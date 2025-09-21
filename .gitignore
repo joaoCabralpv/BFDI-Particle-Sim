@@ -2,3 +2,4 @@
 *.txt
 !example.txt
 *.mp4
+images/
