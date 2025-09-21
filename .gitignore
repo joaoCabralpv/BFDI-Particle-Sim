@@ -1,0 +1,4 @@
+*.cmd
+*.txt
+!example.txt
+*.mp4
